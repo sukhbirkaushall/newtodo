@@ -1,0 +1,90 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #6a1b9a, #8e24aa);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white; 
+  }
+
+  .container {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    width: 300px;
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+
+  .inside {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+
+  #todos {
+    padding: 10px;
+    margin: 10px 0;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+    box-sizing: border-box;
+  }
+  
+  #todos:focus {
+    border: 1px solid #8e24aa;
+    box-shadow: 0 0 10px rgba(142, 36, 170, 0.5); /* Purple focus effect */
+  }
+  
+  #btn {
+    padding: 12px 20px;
+    background-color: #8e24aa; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+  }
+  
+  #btn:hover {
+    background-color: #6a1b9a;
+  }
+  
+
+  #newTask {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 20px;
+    text-align: left;
+    max-height: 200px;
+    overflow-y: auto;
+  }
+  
+  #newTask li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #9d7ba6;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+  }
+  
+
+  #newTask button {
+    padding: 6px 12px;
+    background-color: #f44336; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+  }
